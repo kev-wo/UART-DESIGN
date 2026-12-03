@@ -87,6 +87,9 @@ Open PuTTY or Tera Term on the board's COM port at **38400 baud, 8 data bits, no
 
 ## Simulation
 
+**ModelSim / Questa (one click):** double-click **`modelsim.bat`**, or run `modelsim.bat tb_uart` for a specific testbench. The script compiles everything, runs the testbench and opens the waveforms. `tb_system` simulates 58 ms, so it can take a few minutes. Each testbench prints PASSED or FAILED in the transcript.
+
+
 All testbenches are self-checking: each one prints `PASSED` or `FAILED`.
 
 **GHDL**

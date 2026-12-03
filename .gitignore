@@ -10,3 +10,8 @@ vivado/
 .Xil/
 bitstream/
 scripts/vivado_path.txt
+sim/modelsim/work/
+sim/modelsim/vsim_path.txt
+modelsim.ini
+transcript
+*.wlf
