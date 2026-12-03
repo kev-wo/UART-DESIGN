@@ -1,0 +1,10 @@
+sim/build/
+sim/build_display/
+*.vcd
+*.ghw
+*.cf
+__pycache__/
+vivado/
+*.jou
+*.log
+.Xil/
