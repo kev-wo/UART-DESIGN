@@ -15,6 +15,29 @@ This repository contains a complete UART in **structural VHDL** for the Nexys A7
 
 ---
 
+## One-click demo (Windows, no Vivado GUI)
+
+Double-click **`demo.bat`** (or run `demo.bat COM6` in a terminal). It does three things:
+1. **Builds** `bitstream\top_level.bit` with Vivado in batch mode, but only if the file doesn't exist yet. The first build takes about 5–10 minutes.
+2. **Programs** the board over USB-JTAG.
+3. **Opens PuTTY** on COM6 at 38400 8N1, with CR treated as a new line.
+
+Then press **CPU_RESET** on the board.
+
+| Script | What it does |
+|---|---|
+| `build.bat` | builds the bitstream only. The log is `bitstream\build.log` |
+| `program.bat` | programs the board with the existing bitstream |
+| `terminal.bat [COMx]` | opens PuTTY with the right settings (default COM6) |
+
+Vivado is found through your PATH or under `C:\Xilinx\Vivado\<version>`. If it isn't found, set it before running:
+
+```bash
+set VIVADO=C:\Xilinx\Vivado\2022.1\bin\vivado.bat
+```
+
+The build uses Vivado's non-project flow (`scripts/build_bitstream.tcl`), so it can't get stuck in the GUI's "Queued" run state.
+
 ## Demo guide
 
 ### 1. Build the bitstream

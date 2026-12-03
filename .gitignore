@@ -8,3 +8,4 @@ vivado/
 *.jou
 *.log
 .Xil/
+bitstream/
