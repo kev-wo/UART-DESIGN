@@ -9,3 +9,4 @@ vivado/
 *.log
 .Xil/
 bitstream/
+scripts/vivado_path.txt
