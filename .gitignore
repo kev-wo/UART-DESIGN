@@ -15,3 +15,4 @@ sim/modelsim/vsim_path.txt
 modelsim.ini
 transcript
 *.wlf
+sim/xsim/
